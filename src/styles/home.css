@@ -1,0 +1,170 @@
+
+.hero {
+  min-height: 620px;
+  padding: 90px 10%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  overflow: hidden;
+}
+
+.hero-label {
+  color: #9275d8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  max-width: 650px;
+  margin: 25px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 68px);
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.hero h1 span {
+  color: #9b83dc;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: var(--color-text-light);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 15px 23px;
+  border-radius: 30px;
+  font-size: 13px;
+  transition: var(--transition);
+}
+
+.primary-button {
+  background: var(--color-text);
+  color: white;
+}
+
+.primary-button:hover {
+  background: #8068c0;
+  transform: translateY(-3px);
+}
+
+.secondary-button {
+  border: 1px solid #d8d0eb;
+}
+
+.secondary-button:hover {
+  background: var(--color-pale-lilac);
+}
+
+.hero-visual {
+  min-height: 400px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visual-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.circle-one {
+  width: 320px;
+  height: 320px;
+  background: #e9e1ff;
+}
+
+.circle-two {
+  width: 240px;
+  height: 240px;
+  background: #d8e6ff;
+  transform: translate(55px, 35px);
+  opacity: 0.85;
+}
+
+.visual-card {
+  width: 270px;
+  min-height: 230px;
+  padding: 35px;
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(75, 59, 120, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(-5deg);
+}
+
+.visual-card p {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.visual-star {
+  color: #9478d7;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.visual-signature {
+  margin-top: 18px;
+  color: #9478d7;
+  font-family: 'Playfair Display', serif;
+}
+
+.floating-item {
+  position: absolute;
+  z-index: 3;
+  color: #9478d7;
+}
+
+.floating-one {
+  top: 55px;
+  right: 40px;
+  font-size: 38px;
+}
+
+.floating-two {
+  bottom: 55px;
+  left: 35px;
+  font-size: 45px;
+}
+
+.floating-three {
+  top: 90px;
+  left: 55px;
+  font-size: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+  }
+
+  .hero-visual {
+    min-height: 350px;
+  }
+}

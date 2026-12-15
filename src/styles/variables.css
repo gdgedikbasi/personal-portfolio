@@ -1,0 +1,20 @@
+
+:root {
+  /* Main Colors */
+  --color-lavender: #C8B6FF;
+  --color-soft-blue: #A9C7FF;
+  --color-pale-lilac: #EDE7FF;
+  --color-ice-blue: #D9E8FF;
+
+  /* Background */
+  --color-white: #FFFFFF;
+  --color-background: #FAF9FF;
+
+  /* Text */
+  --color-text: #29243A;
+  --color-text-light: #777386;
+
+  /* Design */
+  --border-radius: 20px;
+  --transition: 0.3s ease;
+}
